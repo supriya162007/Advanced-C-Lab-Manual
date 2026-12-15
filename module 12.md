@@ -12,6 +12,7 @@ Algorithm:
 7.	Move to the next node using the next pointer.
  
 Program:
+```
 struct Node   
 {  
 int data;  
@@ -31,6 +32,7 @@ void display()
         }
     }
 }
+```
 Output:
 ![image](https://github.com/user-attachments/assets/f5d1840a-62c6-41fe-8d73-b4b39df51867)
 
@@ -52,7 +54,7 @@ Algorithm:
 4.	Set head to point to the next node in the stack.
  
 Program:
-
+```
 struct Node   
 {  
 int data;  
@@ -71,7 +73,7 @@ void pop()
         free(temp);
     }
 }
-
+```
 Output:
 
 ![image](https://github.com/user-attachments/assets/db33ad2a-13d6-4829-86d9-f1d883875b0a)
@@ -94,7 +96,7 @@ Algorithm:
 5.	End the display function.
  
 Program:
-
+```
 struct Node
 {
    float data;
@@ -113,7 +115,7 @@ void display()
         }
     }
 }
-
+```
 Output:
 
 ![image](https://github.com/user-attachments/assets/b600a90c-4936-4f10-9ce3-c26e48e02096)
@@ -138,7 +140,7 @@ Algorithm:
 6.	End of Enqueue Operation
  
 Program:
-
+```
 struct Node
 {
    double data;
@@ -165,7 +167,7 @@ void enqueue(double data)
         }
     }
 }
-
+```
 Output:
 
 ![image](https://github.com/user-attachments/assets/e0ad6cfe-77b1-44b9-88e1-0bd8391dd13b)
@@ -191,7 +193,7 @@ o	If the queue is empty (i.e., the front pointer is NULL), return an error or a 
 o	If the queue is not empty, return the data stored in the front node of the linked list (i.e., the element at the head of the queue).
 
 Program:
-
+```
 struct Node
 {
    char data;
@@ -201,7 +203,7 @@ void peek()
 {
     printf("%c\n",front->data);
 }
-
+```
 Output:
 
 ![image](https://github.com/user-attachments/assets/b6e7d93f-b38d-4b27-9db8-42f5eaa4db09)
